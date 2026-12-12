@@ -25,7 +25,7 @@ Students and beginners who want to understand machine learning without complicat
   - Random Forest (in progress)
   - SVM (in progress)
 - **Unsupervised learning**
-  - K-Means (in progress)
+  - K-Means ✅
   - PCA (in progress)
 - **Scikit-learn**: building models in a few lines
 - **Model Evaluation**: MSE, R², accuracy
